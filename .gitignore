@@ -1,0 +1,27 @@
+# Build outputs
+build/
+
+# SQLite amalgamation (auto-downloaded by make sqlite)
+sqlite_baseline/sqlite3.h
+sqlite_baseline/sqlite3.c
+
+# Python virtual environment
+dashboard/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated data (optional — remove these lines if you want to keep CSVs)
+data/results/benchmark_results.csv
+data/results/sqlite_baseline.csv
+data/workloads/workload.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+EOF
